@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Cestovatel
+comment0.text=\r\n\ Dokumentacia\ ku\ triede\ Cestovatel\r\n\r\n\ @author\ Olesia\ Batalova\ 3ZIG20\r\n\ @version\ 1\r\n
+comment1.params=meno\ email\ telefon\ idDokladu\ krajina\ pocetJazykov
+comment1.target=Cestovatel(java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ java.lang.String,\ int)
+comment1.text=\r\n\ Konstruktor\ na\ vytvaranie\ objektov\ typu\ Cestovatel.\r\n
+comment2.params=
+comment2.target=java.lang.String\ getInfo()
+comment2.text=\r\n\ Metoda\ na\ vypis\ informacie\ o\ objekte.\r\n\ @return\ String\ informacie\r\n
+numComments=3

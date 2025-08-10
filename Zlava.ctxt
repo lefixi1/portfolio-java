@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Zlava
+comment1.params=typZlava\ percento
+comment1.target=Zlava(java.lang.String,\ int)
+comment2.params=typZlavy
+comment2.target=void\ setTypZlavy(java.lang.String)
+comment3.params=percento
+comment3.target=void\ setPercento(int)
+comment4.params=
+comment4.target=java.lang.String\ getTypZlavy()
+comment5.params=
+comment5.target=int\ getPercento()
+numComments=6

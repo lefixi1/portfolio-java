@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=DetskyZajazd
+comment0.text=\r\n\ Dokumentacia\ ku\ triede\ DetskyZajazd\r\n\r\n\ @author\ Olesia\ Batalova\ 3ZIG20\r\n\ @version\ 1\r\n
+comment1.params=nazovZajazdu\ datum\ cenu\ popis\ pocetVolnychMiest\ destinacia\ delegat
+comment1.target=DetskyZajazd(java.lang.String,\ java.lang.String,\ int,\ java.lang.String,\ int,\ Destinacia,\ Delegat)
+comment1.text=\r\n\ Konstruktor\ na\ vytvaranie\ objektov\ typu\ DetskyZajazd.\r\n
+comment2.params=
+comment2.target=Delegat\ getDelegat()
+comment2.text=\r\n\ Metoda\ ktora\ vracia\ objekt\ delegat\ typu\ Delegat.\r\n\ @return\ delegat\r\n
+comment3.params=delegat
+comment3.target=void\ setDelegat(Delegat)
+comment3.text=\r\n\ Metoda\ ktora\ nastavi\ objekt\ delegat\ na\ zadanu\ hodnotu.\r\n\ @param\ delegat\r\n
+comment4.params=delegat
+comment4.target=boolean\ addDelegat(Delegat)
+comment4.text=\r\n\ Metoda\ na\ pridavanie\ delegat.\r\n\ @param\ delegat\r\n\ @return\ true\ alebo\ false\r\n
+comment5.params=
+comment5.target=boolean\ declineDelegat()
+comment5.text=\r\n\ Metoda\ na\ odstranenie\ delegata.\r\n\ @param\ delegat\r\n\ @return\ true\ alebo\ false\r\n
+comment6.params=
+comment6.target=boolean\ rezervacia()
+comment6.text=\r\n\ Metoda\ na\ rezervaciu\ zajazdu.\r\n\ @return\ true\ alebo\ false\r\n
+numComments=7
